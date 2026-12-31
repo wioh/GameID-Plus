@@ -2,7 +2,7 @@ ifeq ($(strip $(VITASDK)),)
 $(error Set VITASDK to your VitaSDK directory, e.g. export VITASDK=/usr/local/vitasdk)
 endif
 
-TARGET  := bubbleid
+TARGET  := gameidplus
 OBJS    := src/main.o src/title_id.o src/rows.o
 CC      := $(VITASDK)/bin/arm-vita-eabi-gcc
 CFLAGS  := -std=gnu17 -O2 -Wall -Wextra -mcpu=cortex-a9 -mthumb -fno-builtin

@@ -1,4 +1,4 @@
-# BubbleID
+# GameID+
 
 A small taiHEN plugin that shows a bubble's **Title ID** on the PS Vita's own information screen, right under Name.
 
@@ -14,23 +14,23 @@ For Adrenaline bubbles the ID shown is the bubble's own, which may differ from t
 
 ## Install
 
-1. Download `bubbleid.suprx` from the Releases page and copy it to `ur0:tai/`.
+1. Download `gameidplus.suprx` from the Releases page and copy it to `ur0:tai/`.
 2. Back up your active `config.txt` (`ux0:tai/config.txt` if it exists, otherwise `ur0:tai/config.txt`).
 3. Add the plugin under `*main`:
 
        *main
-       ur0:tai/bubbleid.suprx
+       ur0:tai/gameidplus.suprx
 
    If `*main` already exists, add only the path under it.
 4. Reboot.
 
 **Recovery:** if the home screen fails to load, hold **L** while booting to skip plugins, then remove the line.
 
-**Uninstall:** remove the line, reboot, then delete `ur0:tai/bubbleid.suprx` and `ux0:data/bubbleid.log`.
+**Uninstall:** remove the line, reboot, then delete `ur0:tai/gameidplus.suprx` and `ux0:data/gameidplus.log`.
 
 ## Troubleshooting
 
-`ux0:data/bubbleid.log` records start-up. A normal boot adds:
+`ux0:data/gameidplus.log` records start-up. A normal boot adds:
 
     start, ready-signal hook 400.....
     label hook 400.....
@@ -69,4 +69,4 @@ Supporting another firmware means finding these offsets in its SceShell and chec
 
 ## License
 
-MIT. See [LICENSE](LICENSE). BubbleID is not affiliated with or endorsed by Sony.
+MIT. See [LICENSE](LICENSE). GameID+ is not affiliated with or endorsed by Sony.

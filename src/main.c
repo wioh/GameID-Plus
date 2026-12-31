@@ -1,5 +1,5 @@
 /*
- * BubbleID: adds a "Title ID" row to the LiveArea information screen.
+ * GameID+: adds a "Title ID" row to the LiveArea information screen.
  * Offsets were read from a firmware 3.65 SceShell (module NID 0x5549BF1F).
  * On anything else the plugin does nothing.
  */
@@ -54,7 +54,7 @@ static void status(const char *what, uint32_t value)
 {
     char line[96];
     int n = sceClibSnprintf(line, sizeof(line), "%s %08X\n", what, (unsigned)value);
-    SceUID fd = sceIoOpen("ux0:data/bubbleid.log",
+    SceUID fd = sceIoOpen("ux0:data/gameidplus.log",
                           SCE_O_WRONLY | SCE_O_CREAT | SCE_O_APPEND, 0666);
     if (fd >= 0) {
         sceIoWrite(fd, line, n);
@@ -193,8 +193,8 @@ int module_start(SceSize args, const void *argp)
     shell_modid = tai.modid;
     text_base = (uint32_t)info.segments[0].vaddr;
 
-    ready = sceKernelCreateSema("bubbleid_ready", 0, 0, 1, NULL);
-    worker = sceKernelCreateThread("bubbleid_install", worker_main, 0x10000100,
+    ready = sceKernelCreateSema("gameidplus_ready", 0, 0, 1, NULL);
+    worker = sceKernelCreateThread("gameidplus_install", worker_main, 0x10000100,
                                    0x2000, 0, 0, NULL);
     if (ready < 0 || worker < 0) {
         if (ready >= 0) sceKernelDeleteSema(ready);
