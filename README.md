@@ -4,6 +4,14 @@ A small taiHEN plugin that shows a bubble's **Title ID** on the PS Vita's own in
 
 Highlight an app on the home screen, open **Information** from the Triangle menu, and the ID is there. No separate app and no ID database: it is read from the system for whichever bubble you opened.
 
+## Previews
+<p>
+      <img src="previews/vita-preview.jpg" alt="Title ID on a PS Vita game's information screen" width="330">
+      <img src="previews/port-preview.jpg" alt="Title ID on a port's information screen" width="330">
+      <img src="previews/port-preview.jpg" alt="Title ID on a homebrew's information screen" width="330">
+</p>
+
+
 ## Compatibility
 
 **Firmware 3.65 only.** The plugin relies on addresses specific to that SceShell (module NID `5549BF1F`). On other versions it does nothing.
