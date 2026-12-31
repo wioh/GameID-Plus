@@ -1,0 +1,10 @@
+# Build output (binaries go on the Releases page)
+*.o
+*.elf
+*.velf
+*.suprx
+tests/run
+
+# Never commit: Sony code and device logs
+SceShell_text.bin
+*.log
